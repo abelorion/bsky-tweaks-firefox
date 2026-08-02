@@ -1,5 +1,5 @@
 # bsky-tweaks-firefox
-A short firefox extension fo
+A short firefox extension to tweak things for bluesky to make it more functional and more fun
 
 # Features
 1 - Mutuals badge so you can spot them a mile off
