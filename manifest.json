@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Bsky Tweaks :3",
+  "version": "1.0.3",
+  "permissions": ["storage"],
+  "action":{
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://bsky.app/*"],
+      "js": ["mutual_badge.js", "dc_emoji.js", "gif_saving.js",
+      "feature_sync.js", "hide_followers.js"
+    
+    ],
+      "css": ["style.css"]
+    }
+  ],
+  "host_permissions": ["https://public.api.bsky.app/*"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bsky-tweaks@abelhasnodomain.com"
+    }
+  },
+  "data_collection_properties": {
+    "storage": {
+         "description": "Stores your saved gifs and preferences locally on your device. No data is sent to external servers."
+      }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["joypixels_shortcodes.json"],
+      "matches": ["https://bsky.app/*"]
+    }
+  ]
+}
